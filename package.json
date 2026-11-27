@@ -1,7 +1,7 @@
 {
   "name": "auto-mail-sender",
   "version": "1.0.0",
-  "description": "",
+  "description": "A Node.js command-line tool for preparing and sending personalized job-application emails from a CSV contact list.",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -11,7 +11,16 @@
   "license": "ISC",
   "dependencies": {
     "csv-parse": "^7.0.3",
-    "dotenv": "^18.0.9",
-    "nodemailer": "^10.2.1"
-  }
+    "dotenv": "^18.0.10",
+    "nodemailer": "^10.5.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Moon15Light/Automatic-Mail-Sender.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Moon15Light/Automatic-Mail-Sender/issues"
+  },
+  "homepage": "https://github.com/Moon15Light/Automatic-Mail-Sender#readme"
 }
